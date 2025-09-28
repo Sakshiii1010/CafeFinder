@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h1 {
+  margin: 10px;
+}
+
+.controls {
+  margin: 10px;
+}
+
+#container {
+  display: flex;
+  height: 80vh;
+}
+
+#map {
+  flex: 3;
+  height: 100%;
+}
+
+#sidebar {
+  flex: 1;
+  background: #f9f9f9;
+  overflow-y: auto;
+  border-left: 2px solid #ddd;
+  padding: 10px;
+}
+
+#places-list {
+  list-style: none;
+  padding: 0;
+}
+
+#places-list li {
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #fff;
+}
+
+#places-list li:hover {
+  background: #f1f1f1;
+}

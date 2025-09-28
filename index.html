@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafe Finder (OSM Version)</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+<body>
+  <h1>Cafe Finder</h1>
+
+  <!-- Controls -->
+  <div class="controls">
+    <input type="text" id="location-input" placeholder="Enter city or location">
+    <button id="search-btn">Search Cafes</button>
+    <button id="current-btn">📍 Use My Location</button>
+
+    <label>
+      Min Rating:
+      <select id="rating-filter">
+        <option value="0">All</option>
+        <option value="3">3+</option>
+        <option value="4">4+</option>
+      </select>
+    </label>
+
+    <label>
+      <input type="checkbox" id="open-now"> Open Now
+    </label>
+  </div>
+
+  <!-- Map & Sidebar -->
+  <div id="container">
+    <div id="sidebar">
+      <h3>Nearby Cafes</h3>
+      <ul id="places-list"></ul>
+    </div>
+    <div id="map"></div>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <!-- Our Script -->
+  <script src="script.js"></script>
+</body>
+</html>
